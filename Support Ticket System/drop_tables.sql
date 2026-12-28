@@ -1,0 +1,10 @@
+DROP TABLE IF EXISTS ticket_attachment;
+DROP TABLE IF EXISTS ticket_message;
+DROP TABLE IF EXISTS ticket_tag;
+DROP TABLE IF EXISTS ticket_assignment;
+DROP TABLE IF EXISTS ticket;
+DROP TABLE IF EXISTS tag;
+DROP TABLE IF EXISTS ticket_category;
+DROP TABLE IF EXISTS customer_profile;
+DROP TABLE IF EXISTS [user];
+DROP TABLE IF EXISTS [role];
