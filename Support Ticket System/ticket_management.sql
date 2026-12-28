@@ -55,12 +55,13 @@ CREATE TABLE ticket_category (
     parent_category_id INT NULL,
     is_active BIT NOT NULL DEFAULT 1,
 
-    CONSTRAINT uq_ticket_category_name UNIQUE (category_name),
+    CONSTRAINT uq_ticket_category_name
+        UNIQUE (category_name),
 
     CONSTRAINT fk_ticket_category_parent
         FOREIGN KEY (parent_category_id)
         REFERENCES ticket_category(category_id)
-        ON DELETE SET NULL
+        ON DELETE NO ACTION
         ON UPDATE NO ACTION
 );
 
